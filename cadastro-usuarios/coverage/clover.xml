@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1772064154698" clover="3.2.0">
+  <project timestamp="1772064154698" name="All files">
+    <metrics statements="18" coveredstatements="18" conditionals="14" coveredconditionals="11" methods="1" coveredmethods="1" elements="33" coveredelements="30" complexity="0" loc="18" ncloc="18" packages="1" files="1" classes="1"/>
+    <file name="validateCpf.js" path="/home/rodolfogf/R/PosGrad/Disciplinas/InteligenciaArtificialNaEngenhariaDeSoftware/TrabalhoFinal/Repo/cadastro-usuarios/src/utils/validateCpf.js">
+      <metrics statements="18" coveredstatements="18" conditionals="14" coveredconditionals="11" methods="1" coveredmethods="1"/>
+      <line num="2" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="4" count="5" type="stmt"/>
+      <line num="6" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="8" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="10" count="3" type="stmt"/>
+      <line num="12" count="3" type="stmt"/>
+      <line num="13" count="27" type="stmt"/>
+      <line num="16" count="3" type="stmt"/>
+      <line num="17" count="3" type="cond" truecount="1" falsecount="1"/>
+      <line num="19" count="3" type="cond" truecount="1" falsecount="1"/>
+      <line num="21" count="3" type="stmt"/>
+      <line num="23" count="3" type="stmt"/>
+      <line num="24" count="30" type="stmt"/>
+      <line num="27" count="3" type="stmt"/>
+      <line num="28" count="3" type="cond" truecount="1" falsecount="1"/>
+      <line num="30" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="32" count="2" type="stmt"/>
+      <line num="35" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Register User</h1>
+  <form id="user-form">
+    <label>
+      Name:
+      <input type="text" name="name" required />
+    </label>
+    <label>
+      Email:
+      <input type="email" name="email" required />
+    </label>
+    <label>
+      CPF:
+      <input type="text" name="cpf" required />
+    </label>
+    <label>
+      CEP:
+      <input type="text" name="cep" required />
+    </label>
+    <div id="cep-error" style="color: red; display: none;"></div>
+    
+    <label>
+      Logradouro:
+      <input type="text" name="logradouro" readonly />
+    </label>
+    <label>
+      Bairro:
+      <input type="text" name="bairro" readonly />
+    </label>
+    <label>
+      Localidade:
+      <input type="text" name="localidade" readonly />
+    </label>
+    <label>
+      UF:
+      <input type="text" name="uf" readonly />
+    </label>
+    <label>
+      Número:
+      <input type="text" name="numero" disabled />
+    </label>
+    
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="result-container" style="display: none; margin-top: 2rem;">
+    <div id="result-message"></div>
+    <div id="result-details" style="margin-top: 1rem;"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
